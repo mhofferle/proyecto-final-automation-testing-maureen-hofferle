@@ -1,0 +1,7 @@
+# pip install -r requirements.txt
+pytest
+selenium
+requests
+pytest-html
+webdriver-manager
+pytest-check

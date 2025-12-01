@@ -1,0 +1,17 @@
+{
+    "valid_user_1": {
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "login_bool": true 
+    },
+    "valid_user_2": {
+        "username": "visual_user",
+        "password": "secret_sauce",
+        "login_bool": true
+    },
+    "invalid_user": {
+        "username": "wrong_user",
+        "password": "secret_sauce",
+        "login_bool": false
+    }
+}
